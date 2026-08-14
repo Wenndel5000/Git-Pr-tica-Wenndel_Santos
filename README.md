@@ -1,6 +1,5 @@
 Projeto Git Prático
-
-Avaliação de Git e GitHub
+Avaliação prática de Git e GitHub.
 
 Alteração realizada na branch principal.
-
+Alteração realizada na branch conflito-local.
